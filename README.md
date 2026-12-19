@@ -1,2 +1,3 @@
-# Demo projek
-First day of gitclass
+gitclass first day
+ woi gitclass 
+Pushed with a plain git push.
